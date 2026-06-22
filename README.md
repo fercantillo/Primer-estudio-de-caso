@@ -1,6 +1,5 @@
 # Analizador de Expresiones Aritméticas
 
-Proyecto Java para el curso de Estructuras de Datos.
 
 ## Compilar
 
